@@ -42,7 +42,6 @@ OpenPose has distinct advantages and limitations that are important for your gai
 | | **Potential Limitations**: Accuracy can decrease with **heavy occlusion** (limbs blocked), **very fast movements**, or in **extremely crowded scenes** where limbs from different people overlap. |
 ------------------------------------------
 # MoveNet
-------------------------------------------
 
 ### MoveNet: Input and Output Specifications
 MoveNet is designed for real-time, single-person applications with a streamlined approach to inputs and outputs.
