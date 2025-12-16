@@ -4,6 +4,8 @@ Health & Gait: 398 subjects with labels https://github.com/AVAuco/healthgait
 * Data: https://zenodo.org/records/14039922
 
 Gait Abnormality Video Dataset: 400 subjects with abnormal patterns https://github.com/Rahmyyy/GAVD
+> YOutube videos should be accessed via this API: https://developers.google.com/youtube/v3/video-trainability
+> 
 
 Japanese Dataset with 10,000 subjects, no labels http://www.am.sanken.osaka-u.ac.jp/BiometricDB/GaitLP.html
 
