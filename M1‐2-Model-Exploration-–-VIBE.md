@@ -7,6 +7,7 @@ Possibly compatibility issues.
 
 ## Usability
 In general seems to give a more detailed entire body registration. In comparison to MediaPipe Pose however I'm not sure if it registers marker which would be interesting in our case to estimate any problems in the body movement and to determine the points of importance.
+Here, we get a full 3D body surface indication, but no registration points. It might be better to determine the registration points (body markers) for more accurate anaylsis of motion. Even if the surface analysis seems quite accurate one needs to extract the body landmarks afterwards for further analysis. 
 
 ## Features
 Video Inference for Body Pose and Shape Estimation (VIBE) is a video pose and shape estimation method. It predicts the parameters of SMPL body model for each frame of an input video. Pleaser refer to our [arXiv report](https://arxiv.org/abs/1912.05656) for further details.
