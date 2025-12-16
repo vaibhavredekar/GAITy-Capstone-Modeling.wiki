@@ -62,3 +62,17 @@
 30 - right heel  
 31 - left foot index  
 32 - right foot index  
+
+## Model Details
+Lite (3MB size), Fu l (6 MB size) and Heavy (26 MB size) models, to estimate the full 3D body pose of an individual in videos captured by a sma phone or web camera. Optimized for on-device, real-time tness applications: Lite model runs ~44 FPS on a CPU via [XNNPack](https://github.com/google/XNNPACK) TFLite and ~49 FPS via TFLite GPU on a Pixel 3. Ful model runs ~18 FPS on a CPU via XNNPack TFLiteand ~40 FPS via TFLite GPU on a Pixel 3. Heavy model runs ~4 FPS on a CPU via XNNPack TFLite and ~19 FPS via TFLite GPU on a Pixel 3.
+
+## Inputs
+Regions in the video frames where a person has been detected. Represented as a 256x256x3 array with aligned human ful body pa , centered by mid-hip in ve ical body pose and rotation disto ion of (-10, 10) . Channels order: RGB with values in [0.0, 1.0].
+
+## Outputs
+33x5 array corresponding to (x, y, z, visibility, presence).
+* X, Y coordinates are local to the region of interest and range from [0.0, 255.0].
+* Z coordinate is measured in "image pixels" like the X and Y coordinates and represents the distance relative to the plane of the subject's hips, which is the origin of the Z axis. Negative values are between the hips and the camera; positive values are behind the hips. Z coordinate scale is similar with X, Y scales but has different nature as obtained not via human annotation, by fitting synthetic data ([GHUM](https://openaccess.thecvf.com/content_CVPR_2020/papers/Xu_GHUM__GHUML_Generative_3D_Human_Shape_and_Articulated_Pose_CVPR_2020_paper.pdf) model) to the 2D annotation. Note, that Z is not metric but up to scale.
+* Visibility is in the range of [min_ oat, max_ oat] and a er user-applied sigmoid denotes the probability that a keypoint is located within the frame and not occluded by another bigger body pa or another object.
+* Presence is in the range of [min_ oat, max_ oat] and a er user-applied sigmoid denotes the probability that a keypoint is located within the frame.
+
