@@ -33,4 +33,5 @@ Japanese Dataset with 10,000 subjects, no labels http://www.am.sanken.osaka-u.ac
 Models:
 https://github.com/ShiqiYu/OpenGait
 
-## Article of how to improve Mediapipe skeletons recognition: https://medium.com/@zlodeibaal/how-to-improve-mediapipe-skeletons-recognition-7c3009774dd4
+## Article of how to improve Mediapipe skeletons recognition: 
+https://medium.com/@zlodeibaal/how-to-improve-mediapipe-skeletons-recognition-7c3009774dd4
