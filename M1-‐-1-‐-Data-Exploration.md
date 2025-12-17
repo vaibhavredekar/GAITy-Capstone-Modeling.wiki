@@ -9,6 +9,8 @@ Gait Abnormality Video Dataset: 400 subjects with abnormal patterns https://gith
 
 Japanese Dataset with 10,000 subjects, no labels http://www.am.sanken.osaka-u.ac.jp/BiometricDB/GaitLP.html
 
+Overview of many datasets: https://iapr-tc4.org/gait-datasets/
+
 Additional data sources
 * https://github.com/UniMelbHumanRoboticsLab/Human_Walking_Dataset_MelbUni2023 
 * Gutenberg/GaitRec Force data: https://www.ustp.at/en/stories/news/one-of-the-world2019s-largest-databases-for-gait-analysis
