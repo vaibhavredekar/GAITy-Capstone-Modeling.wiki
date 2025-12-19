@@ -1,3 +1,59 @@
+Summary:
+
+1. Trendelenburg gait (pelvic drop)
+What you see:
+Pelvis drops on swing side
+Often with trunk lean toward stance leg
+
+Example Videos:
+https://youtu.be/DkSTr7K-eAo?si=bgbZuljw0-FfQJWD - 30-60sec
+https://www.youtube.com/watch?v=olZYoe3gr2Q
+
+
+
+2. Antalgic gait (pain-avoidance pattern)
+What you see:
+Shortened stance phase on one side
+Asymmetric step timing
+Visual detectability: ✅ Very high
+Cause: Pain (hip, knee, ankle, foot) due to fracture, inflammation, tear, bruise etc.
+
+Example Videos: https://www.youtube.com/watch?v=4SZ0b9rjLtw
+
+
+3. Asymmetric step length / stance time
+What you see:
+Unequal steps
+Unequal single-limb support time
+Visual detectability: ✅ Very high
+Common causes:
+Post-injury
+Neurological conditions
+Habitual asymmetry
+
+Videos: 
+Hip rotates too far forward: https://www.youtube.com/shorts/It_5bBI2UAQ
+Hip rotates too far backward: 
+
+
+4. Excessive trunk lean / lateral sway
+What you see:
+Side-to-side trunk movement
+Often accompanies Trendelenburg
+Visual detectability: ✅ Very high
+Cause:
+Balance deficits
+Hip/core weakness
+
+Videos: https://www.youtube.com/shorts/t8Ma1qMC-0E
+
+
+
+
+
+
+
+
 Prompt: 
 You are an expert in movement science and data science/machine learning/ai. ...
 What movement patterns and orthopaedic conditions are realiably detectable by visual gait analysis? Please sort by ease of detection and provide information whether they can be treated with exercises and posture/movement education.
