@@ -74,3 +74,4 @@ Link:
 - Link to explanations: https://github.com/open-mmlab/mmskeleton/blob/master/doc/START_RECOGNITION.md
 - Link to arrive: https://arxiv.org/abs/1801.07455
 - Direct link to paper: https://arxiv.org/pdf/1801.07455
+- Link to ST-GCN and how to train: https://github.com/yysijie/st-gcn/blob/master/OLD_README.md
