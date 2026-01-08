@@ -48,6 +48,7 @@ Temporal convs link the same joints across frames
 
 * **ST-GCN**: Excellent for spatial coordination abnormalities (coupling, asymmetry): 
 <img width="261" height="19" alt="image" src="https://github.com/user-attachments/assets/00d3c33e-4eec-4c94-8fae-204a6a429997" />
+- https://github.com/yysijie/st-gcn
 
 * Both can classify sequences as NORMAL / ABNORMAL
 * ST-GCN can detect **more subtle, clinically relevant abnormalities**
