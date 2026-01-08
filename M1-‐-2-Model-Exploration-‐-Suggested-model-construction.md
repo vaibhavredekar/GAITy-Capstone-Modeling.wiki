@@ -62,3 +62,11 @@ Temporal convs link the same joints across frames
 > * Model captures **spatial + temporal relationships**
 4. **Train / evaluate** using **subject-wise split**
 > * Avoid frame-level splits to prevent leakage
+
+## Newer model of the ST-GCN project is the MMSkeleton project
+
+Link: 
+- MMSkeleton: https://github.com/open-mmlab/mmskeleton/tree/master
+- Link to explanations: https://github.com/open-mmlab/mmskeleton/blob/master/doc/START_RECOGNITION.md
+- Link to arrive: https://arxiv.org/abs/1801.07455
+- Direct link to paper: https://arxiv.org/pdf/1801.07455
