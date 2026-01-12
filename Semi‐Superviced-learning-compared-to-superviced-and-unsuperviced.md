@@ -2,17 +2,11 @@
 - algorithm goal ist similar to supervised learning 
 - learning benefits from adding more unlabled examples
 
-<html><body>
-<!--StartFragment--><html><head></head><body>
-Approach | Likely Outcome
--- | --
+
+Approach | Likely Outcome -- | --
 Supervised | Overfits badly, weak generalization
 Unsupervised | Can cluster healthy vs unusual, but no clinical labels
 Semi-Supervised | Best candidate for anomaly detection + classification
-
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 
 
