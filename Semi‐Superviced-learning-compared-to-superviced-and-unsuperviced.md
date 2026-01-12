@@ -43,7 +43,7 @@
 - Performance metrics subjective
 - Harder to benchmark for medical decision making
 
-Supervised learning
+# Supervised learning
 ## Pros
 - Best predictive accuracy when labels are abundant
 - Direct mapping from data → target
