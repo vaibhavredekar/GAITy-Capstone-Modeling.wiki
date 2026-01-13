@@ -6,7 +6,7 @@
 
 | Approach | Likely Outcome | 
 |---------|----------|
-| Supervised | Overfits badly, weak generalization | 
+| Supervised | Overfits badly, weak generalization, but solid choice (without classification)| 
 | Unsupervised | Can cluster healthy vs unusual, but no clinical labels | 
 | Semi-Supervised | Best candidate for anomaly detection + classification | 
 
